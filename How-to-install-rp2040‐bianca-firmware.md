@@ -1,4 +1,4 @@
-Following steps are tested on macOS 14.1:
+# Following steps are tested on macOS 14.1:
 
 1. Install homebrew [like this](https://brew.sh)
 2. Install the correct compiler with `brew install --cask gcc-arm-embedded`
