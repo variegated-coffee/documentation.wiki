@@ -1,4 +1,4 @@
-# How to install esphome-bianca
+# How to install the esphome-bianca firmware
 
 Following steps have been tested on a Macbook M3 with macOS 14.1. It should be very similar for other OS that have [python](https://www.python.org/downloads/) and [pip](https://pip.pypa.io/en/stable/installation/) installed.
 
