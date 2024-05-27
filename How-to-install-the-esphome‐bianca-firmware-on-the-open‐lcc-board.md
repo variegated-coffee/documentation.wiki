@@ -5,7 +5,7 @@ Following steps have been tested on a Macbook M3 with macOS 14.1. It should be v
 There are at least two ways to install the esphome-bianca on the open-lcc board. The first (via the esphome-cli version) is suggested. But there is also the possibility to install it directly from esphome installed on a homeassistant device.
 
 
-## How to install esphome-bianca via esphome cli version
+# How to install esphome-bianca via esphome cli version
 1. Install correct version of esp home `pip install "esphome==2023.10.0"`.
 2. Install correct version of pillow that is needed by this version of esphome with `pip install "pillow==10.0.1"`
 3. Connect the open-lcc board to the debug board
