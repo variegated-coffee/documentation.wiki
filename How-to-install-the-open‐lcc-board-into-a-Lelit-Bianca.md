@@ -100,7 +100,7 @@ width="800"
 
 8. Mount the open-lcc board in the same way as the stock LCC with the 4 screws and check if you can push the buttons.
 ---
-9. You can drill a hole in the grey plastic cover of the LCC or just route the antenna trough an exiting cutout. Gently plug in the WIFI antenna into the ESP-32. Mount the plastic cover with the screws and metal bracket as seen in step 6.<br />
+9. You can drill a hole in the grey plastic cover of the LCC or just route the antenna trough an exiting cutout. Gently plug in the WIFI antenna into the ESP-32(*NOTE: There is a better way to mount the antenna but I do not have any pictures for that, please see the last picture to get the idea of how to route the antenna cable*). Mount the plastic cover with the screws and metal bracket as seen in step 6.<br />
 
 <img
 src="https://github.com/variegated-coffee/documentation/blob/main/pictures/Install_open-lcc_Step9.jpg"
@@ -127,6 +127,12 @@ width="800"
  Antenna position | Antenna hidden
 :-------------------------:|:-------------------------:
 |  ![](https://github.com/variegated-coffee/documentation/blob/main/pictures/Install_open-lcc_Step11_1.jpg) |![](https://github.com/variegated-coffee/documentation/blob/main/pictures/Install_open-lcc_Step11_2.jpg)
+
+### Better Routing of the antenna
+ Antenna position | Antenna hidden
+:-------------------------:|:-------------------------:
+|  ![](https://github.com/variegated-coffee/documentation/blob/main/pictures/antenna_routing_1.jpeg) |![](https://github.com/variegated-coffee/documentation/blob/main/pictures/antenna_routing_2.jpeg)
+
 
 ---
 
