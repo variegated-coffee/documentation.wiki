@@ -24,6 +24,8 @@
 3. Solder the two buttons (Omron B3S-1000 or similar) onto the board on position SW1 and SW2
 4. Add some doublesided tape and some spacer (~1.5mm) for the display (It should also work without the spacer). Then bend the display onto the double sided tape.
 
+![Step 1](https://github.com/variegated-coffee/documentation/pictures/Install_open-lcc_Step1.jpg)
+
 Solder the components             |  Add double sided tape (and spacer)
 :-------------------------:|:-------------------------:
 ![](/https://github.com/variegated-coffee/documentation/pictures/PCB_Step1.jpg)  |  ![](/https://github.com/variegated-coffee/documentation/pictures/PCB_Step2.jpg)S
