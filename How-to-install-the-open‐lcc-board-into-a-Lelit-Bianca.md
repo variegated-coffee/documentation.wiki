@@ -26,7 +26,7 @@
 
 Solder the components             |  Add double sided tape (and spacer)
 :-------------------------:|:-------------------------:
-![](pictures/PCB_Step1.jpg)  |  ![](pictures/PCB_Step2.jpg)S
+![](/https://github.com/variegated-coffee/documentation/pictures/PCB_Step1.jpg)  |  ![](/https://github.com/variegated-coffee/documentation/pictures/PCB_Step2.jpg)S
 
 5. Solder the TE 280372-1 header (You can use a standard 2.54 mm pin header instead, but this is highly recommended). Note the orientation of the connector. It shall be the same as seen in the picture below.
 ![](pictures/PCB_Step3.jpg)
